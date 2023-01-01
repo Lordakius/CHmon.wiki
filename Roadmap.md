@@ -9,3 +9,4 @@
 ## backlog and ideas
 
 * organize existing directories
+* use this as a blueprint for a generic purpose content manager
